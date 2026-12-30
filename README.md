@@ -3,7 +3,6 @@
 <div align="center">
   
 
-
 ### LambdaTest • Software Quality Assurance • Web Application Testing
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2500&pause=800&color=E879F9&center=true&vCenter=true&width=800&lines=Testing+Airline+Web+Application+Workflows;Cross-Browser+Compatibility+Validation;Identifying+and+Reporting+Functional+Defects;Improving+Web+Application+Reliability" />
